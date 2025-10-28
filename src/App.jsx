@@ -9,11 +9,6 @@ import About from "./components/About";
 import Home from "./components/Home";
 import SeatSelection from "./components/SeatSelection";
 import PayNow from "./components/PayNow";
-
-
-
-
-
 function App() {
   return (
     <>
